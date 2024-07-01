@@ -13,3 +13,4 @@
 6. [ ] Create a new MacOS file association in the file `CMake/vimage_macos.spec`
     1. [ ] Under `CFBundleDocumentTypes`, add a new stanza for the new file type.
     2. [ ] Consult https://developer.apple.com/library/archive/documentation/Miscellaneous/Reference/UTIRef/Articles/System-DeclaredUniformTypeIdentifiers.html for some mac file type conventions.
+    3. [ ] See also https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
