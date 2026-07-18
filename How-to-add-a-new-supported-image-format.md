@@ -14,3 +14,4 @@
     1. [ ] Under `CFBundleDocumentTypes`, add a new stanza for the new file type.
     2. [ ] Consult https://developer.apple.com/library/archive/documentation/Miscellaneous/Reference/UTIRef/Articles/System-DeclaredUniformTypeIdentifiers.html for some mac file type conventions.
     3. [ ] See also https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+7. [ ] Create a new linux association in CMake/resources/debian/mimetypes-vimage.xml
