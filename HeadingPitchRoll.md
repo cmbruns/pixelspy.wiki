@@ -5,8 +5,8 @@ Coordinate Reference Frames
 | Real World    |  sky           | north             |  east                 |
 | Camera        |  top of camera | front lens        |  right side of camera |
 | Uncorrected Image | image top  | image center      |  image right          |
-| Corrected Image |  image top   | image center      |  image right          |
 | Viewer App |  top of screen    | user eye -> screen center |  screen right         |
+| Corrected Image |  image top   | image center      |  image right          |
 
 GPano angles
 
