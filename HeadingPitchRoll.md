@@ -1,4 +1,4 @@
-Coordinate Reference Frames
+## Coordinate Reference Frames
 
 | Frame         | Up direction   | Forward direction | Right direction       |
 |-------------- | ------------   | ----------------- | ---------------       |
@@ -8,7 +8,7 @@ Coordinate Reference Frames
 | Viewer App |  top of screen    | user eye -> screen center |  screen right         |
 | Corrected Image |  image top   | image center      |  image right          |
 
-GPano angles
+## GPano camera pose angles
 
 | Frame  | Zero heading,pitch,roll | Positive camera heading (yaw)<br>GPano:PoseHeadingDegrees | Positive camera pitch<br>GPano:PosePitchDegrees | Positive camera roll<br>GPano:PoseRollDegrees |
 | ------ | ----------------------- | ----------------------- | --------------------- | -------------------- |
