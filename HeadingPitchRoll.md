@@ -14,7 +14,7 @@ When reasoning about spatial transformations, it can be helpful to individually 
 
 ## GPano camera pose angles
 
-The three pose angles *GPano:PoseHeadingDegrees*, *GPano:PosePitchDegrees*, and *GPano:PoseRollDegrees* describe the orientation of the camera used to capture panoramic 360 image. In particular they represent the pose of the *camera frame* as it relates to the *world frame*.
+The three pose angles *GPano:PoseHeadingDegrees*, *GPano:PosePitchDegrees*, and *GPano:PoseRollDegrees* describe the orientation of the camera used to capture panoramic 360 image. In particular they represent the pose of the *camera frame* as it relates to the *world frame*. These three rotation values heading, pitch, and roll are directly related to the same concepts used in aviation and aerospace, where the heading (yaw), pitch, and roll describe the orientation of an aircraft in the world. These angles have the same meaning in both the aerospace and photography fields.
 
 | Coordinate Frame  | Zero heading,pitch,roll | Positive camera heading (yaw)<br>GPano:PoseHeadingDegrees | Positive camera pitch<br>GPano:PosePitchDegrees | Positive camera roll<br>GPano:PoseRollDegrees |
 | ------ | ----------------------- | ----------------------- | --------------------- | -------------------- |
