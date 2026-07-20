@@ -10,7 +10,7 @@ Coordinate Reference Frames
 
 GPano angles
 
-| Frame  | Zero heading,pitch,roll | Positive camera heading | Positive camera pitch | Positive camera roll |
+| Frame  | Zero heading,pitch,roll | Positive camera heading (yaw) | Positive camera pitch | Positive camera roll |
 | ------ | ----------------------- | ----------------------- | --------------------- | -------------------- |
 | Real World | forward north<br>right east | forward north<br>right east | forward north<br>right east | forward north<br>right east |
 | Aviation analogy | nose north<br>wings level | nose east of north<br>wings level | nose tilted up<br>horizon level | nose north<br>right wing dipped down | 
