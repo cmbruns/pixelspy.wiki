@@ -6,7 +6,7 @@ Coordinate Reference Frames
 | Camera        |  top of camera | front lens        |  right side of camera |
 | Uncorrected Image | image top  | image center      |  image right          |
 | Corrected Image |  image top   | image center      |  image right          |
-| Viewer App |  top of screen    | screen center     |  screen right         |
+| Viewer App |  top of screen    | user eye -> screen center |  screen right         |
 
 GPano angles
 
