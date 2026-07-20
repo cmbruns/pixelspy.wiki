@@ -17,4 +17,4 @@ GPano angles
 | Camera | lens points north<br>camera level | lens points east of north<br>camera level | lens points above horizon<br> | right side dipped down |
 | Uncorrected image | north at center<br>horizon level | north left of center, horizon level | horizon below center, horizon level | horizon rotated ccw |
 | Viewer correction | none | move horizon right | move horizon up | rotate horizon cw |
-
+| Corrected image | north at center<br>horizon level | north at center<br>horizon level | north at center<br>horizon level | north at center<br>horizon level |
