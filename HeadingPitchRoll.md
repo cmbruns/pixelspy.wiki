@@ -12,8 +12,9 @@ GPano angles
 
 | Frame  | Zero heading,pitch,roll | Positive camera heading | Positive camera pitch | Positive camera roll |
 | ------ | ----------------------- | ----------------------- | --------------------- | -------------------- |
-| Real World forward direction | north    | north   |  north         |   north  |
-| Aviation analogy | nose points north, wings level | nose points east of north | nose raised up | right wind dipped down | 
-| Camera | lens points north, camera level | lens points east of north | lens points above horizon | right side dipped down |
-| Uncorrected image center | center north<br>horizon level | center east of north, horizon level | center above horizon, horzion level | horizon rotated ccw |
+| Real World | forward north<br>right east | forward north<br>right east | forward north<br>right east | forward north<br>right east |
+| Aviation analogy | nose north<br>wings level | nose east of north<br>wings level | nose tilted up<br>horizon level | nose north<br>right wing dipped down | 
+| Camera | lens points north<br>camera level | lens points east of north<br>camera level | lens points above horizon<br> | right side dipped down |
+| Uncorrected image | north at center<br>horizon level | north left of center, horizon level | horizon below center, horizon level | horizon rotated ccw |
+| Viewer correction | none | move horizon right | move horizon up | rotate horizon cw |
 
