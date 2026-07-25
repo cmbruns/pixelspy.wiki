@@ -16,6 +16,11 @@ When reasoning about spatial transformations, it can be helpful to individually 
 
 The three pose angles *GPano:PoseHeadingDegrees*, *GPano:PosePitchDegrees*, and *GPano:PoseRollDegrees* describe the orientation of the camera used to capture panoramic 360 image. In particular they represent the pose of the *camera frame* as it relates to the *world frame*. These three rotation values heading, pitch, and roll are directly related to the same concepts used in aviation and aerospace, where the heading (yaw), pitch, and roll describe the orientation of an aircraft in the world. These angles have the same meaning in both the aerospace and photography fields.
 
+| Camera (Ricoh Theta) | Aircraft |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/ricohapi/theta-api-specs/main/theta-metadata/assets/img/axis.png" width="200"> | <img alt="Roll-Pitch-and-Yaw-Positive-Rotation-Angles-in-the-Aircraft-Frame" src="https://github.com/user-attachments/assets/e1a13325-2096-4b0d-9524-554f47cd713d" width="300"/> |
+
+
 | Coordinate Frame  | Zero heading,pitch,roll | Positive camera heading (yaw)<br>GPano:PoseHeadingDegrees | Positive camera pitch<br>GPano:PosePitchDegrees | Positive camera roll<br>GPano:PoseRollDegrees |
 | ------ | ----------------------- | ----------------------- | --------------------- | -------------------- |
 | Real World (never changes) | forward north<br>right east<br><img width="130" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> | forward north<br>right east<br><img width="130" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> | forward north<br>right east<br><img width="130" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> | forward north<br>right east<br><img width="130" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> |
