@@ -42,7 +42,7 @@ The GPano angle metadata are created by the camera itself. This line of cameras 
 
 ## Comparison of pose roll correction in panorama viewers
 
-Using the positive roll image from the table above.
+Using the positive roll image from the table above. The input image is taken directly from the camera without modification.
 
 | Viewer | Result | Verdict |
 | ------ | ------ | ------- |
