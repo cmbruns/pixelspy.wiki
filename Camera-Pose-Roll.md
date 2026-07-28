@@ -49,6 +49,5 @@ Using the positive roll image from the table above. The input image is taken dir
 | [vimage](https://github.com/cmbruns/vimage) | <img width="250" alt="R0017286_view" src="https://github.com/user-attachments/assets/e017cb19-b85c-4095-a9f3-3c7ba2adf74e" />| PASS |
 | [360PanoMeta](https://tools.rodrigopolo.com/360PanoMeta/) | <img width="250" alt="360PanoMeta" src="https://github.com/user-attachments/assets/83058ebb-77fd-4cac-8139-29399e17251b" /> | FAIL |
 | [renderstuff](https://renderstuff.com/tools/360-panorama-web-viewer/) | <img width="250" alt="renderstuff" src="https://github.com/user-attachments/assets/e516bd8f-5ef5-4330-82ea-e64f5b8a4490" /> | PASS |
-| [SimplePanoramaViewer](https://apps.microsoft.com/detail/9ppd1bz9pkbj?hl=en-US&gl=US) | <img width="250" alt="SimplePanoramaViewer" src="https://github.com/user-attachments/assets/ba82a1ad-4dae-420e-bb6d-d67e6ed66e97" />
- | FAIL |
+| [SimplePanoramaViewer](https://apps.microsoft.com/detail/9ppd1bz9pkbj?hl=en-US&gl=US) | <img width="250" alt="SimplePanoramaViewer" src="https://github.com/user-attachments/assets/ba82a1ad-4dae-420e-bb6d-d67e6ed66e97" /> | FAIL |
 
