@@ -22,6 +22,8 @@ The three pose angles *GPano:PoseHeadingDegrees*, *GPano:PosePitchDegrees*, and 
 
 NOTE: The red arrow showing camera yaw angle (above) from the Ricoh Metadata documentation actually points in the opposite direction to how it really works. Pitch and roll are correct.
  
+The following table shows the meaning of the camera pose roll angle in each of the reference frames, including some photos I took to demonstrate how it works in the popular Ricoh Theta series of cameras.
+
 | Coordinate Frame  | Zero camera roll | Positive camera roll<br>GPano:PoseRollDegrees |
 | ------ | ----------------------- | ----------------------- |
 | Real World (never changes) | forward north<br>right east<br><img width="250" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> | forward north<br>right east<br><img width="250" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> |
