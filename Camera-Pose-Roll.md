@@ -20,6 +20,8 @@ The three pose angles *GPano:PoseHeadingDegrees*, *GPano:PosePitchDegrees*, and 
 | --- | --- |
 | <img src="https://raw.githubusercontent.com/ricohapi/theta-api-specs/main/theta-metadata/assets/img/axis.png" width="200"> | <img alt="Roll-Pitch-and-Yaw-Positive-Rotation-Angles-in-the-Aircraft-Frame" src="https://github.com/user-attachments/assets/e1a13325-2096-4b0d-9524-554f47cd713d" width="300"/> |
 
+NOTE: The red arrow showing camera yaw angle (above) from the Ricoh Metadata documentation actually points in the opposite direction to how it really works. Pitch and roll are correct.
+ 
 | Coordinate Frame  | Zero camera roll | Positive camera roll<br>GPano:PoseRollDegrees |
 | ------ | ----------------------- | ----------------------- |
 | Real World (never changes) | forward north<br>right east<br><img width="250" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> | forward north<br>right east<br><img width="250" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> |
