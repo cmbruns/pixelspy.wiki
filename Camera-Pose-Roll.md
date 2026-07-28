@@ -21,7 +21,9 @@ The three pose angles *GPano:PoseHeadingDegrees*, *GPano:PosePitchDegrees*, and 
 | <img src="https://raw.githubusercontent.com/ricohapi/theta-api-specs/main/theta-metadata/assets/img/axis.png" width="200"> | <img alt="Roll-Pitch-and-Yaw-Positive-Rotation-Angles-in-the-Aircraft-Frame" src="https://github.com/user-attachments/assets/e1a13325-2096-4b0d-9524-554f47cd713d" width="300"/> |
 
 NOTE: The red arrow showing camera yaw angle (above) from the Ricoh Metadata documentation actually points in the opposite direction to how it really works. Pitch and roll are correct.
- 
+
+## Positive PoseRollDegrees value scenario
+
 The following table shows the meaning of the camera pose roll angle in each of the reference frames, including some photos I took to demonstrate how it works in the popular Ricoh Theta series of cameras.
 
 The GPano angle metadata are created by the camera itself. This line of cameras has been in popular use for more than ten years.
@@ -39,3 +41,10 @@ The GPano angle metadata are created by the camera itself. This line of cameras 
 | Corrected image<br>(vimage viewer) | <img width="250" alt="R0017284_view" src="https://github.com/user-attachments/assets/3b52f1de-fadf-42e5-93a6-f93e8d76dc24" /> | <img width="250" alt="R0017286_view" src="https://github.com/user-attachments/assets/e017cb19-b85c-4095-a9f3-3c7ba2adf74e" />
  |
 
+## Comparison of different viewers
+
+Using the positive roll image from the table above.
+
+| Viewer | Result | Verdict |
+| ------ | ------ | ------- |
+| vimage | <img width="250" alt="R0017286_view" src="https://github.com/user-attachments/assets/e017cb19-b85c-4095-a9f3-3c7ba2adf74e" />| PASS |
