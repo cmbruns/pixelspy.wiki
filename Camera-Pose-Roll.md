@@ -1,4 +1,4 @@
-# Handling GPano Heading, Pitch, and Roll values.
+# About GPano Pose Roll values
 
 When reasoning about spatial transformations, it can be helpful to individually reason about each distinct coordinate reference frame. There are at least five frames relevant to understanding the GPano:Pose values.
 
