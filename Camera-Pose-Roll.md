@@ -52,4 +52,4 @@ Using the positive roll image from the table above. The input image is taken dir
 | [SimplePanoramaViewer](https://apps.microsoft.com/detail/9ppd1bz9pkbj?hl=en-US&gl=US) | <img width="250" alt="SimplePanoramaViewer" src="https://github.com/user-attachments/assets/ba82a1ad-4dae-420e-bb6d-d67e6ed66e97" /> | FAIL |
 | [360PhotoCam](https://360photocam.com/online-viewer/) | <img width="250" alt="360PhotoCam" src="https://github.com/user-attachments/assets/ec7027bd-0e6b-435e-93a7-1b1ec0a69c61" />| PASS |
 | [Html360](https://progamergov.github.io/html-360-viewer/) | <img width="250" alt="Html360" src="https://github.com/user-attachments/assets/84979e37-faa8-420d-a165-13e4b29d17ea" /> | FAIL |
-
+| [PanoramaGenerator](https://panoramagenerator.com/360-panorama-viewer) | <img width="250" alt="PanoramaGenerator" src="https://github.com/user-attachments/assets/13608c31-492b-4f7d-835a-2c65e3d89e18" /> | PASS |
