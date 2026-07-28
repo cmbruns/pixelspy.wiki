@@ -24,7 +24,7 @@ NOTE: The red arrow showing camera yaw angle (above) from the Ricoh Metadata doc
  
 The following table shows the meaning of the camera pose roll angle in each of the reference frames, including some photos I took to demonstrate how it works in the popular Ricoh Theta series of cameras.
 
-
+The GPano angle metadata are created by the camera itself. This line of cameras has been in popular use for more than ten years.
 
 | Coordinate Frame  | Zero camera roll | Positive camera roll<br>GPano:PoseRollDegrees |
 | ------ | ----------------------- | ----------------------- |
