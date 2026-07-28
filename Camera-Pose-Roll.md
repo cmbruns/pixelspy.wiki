@@ -47,3 +47,5 @@ Using the positive roll image from the table above.
 | Viewer | Result | Verdict |
 | ------ | ------ | ------- |
 | vimage | <img width="250" alt="R0017286_view" src="https://github.com/user-attachments/assets/e017cb19-b85c-4095-a9f3-3c7ba2adf74e" />| PASS |
+| 360PanoMeta | <img width="250" alt="360PanoMeta" src="https://github.com/user-attachments/assets/83058ebb-77fd-4cac-8139-29399e17251b" /> | FAIL |
+
