@@ -36,7 +36,6 @@ The GPano angle metadata are created by the camera itself. This line of cameras 
 | GPano:PoseRollDegrees<br>(from the camera itself) | -0.7 degrees | +10.1 degrees |
 | Viewer correction | none | rotate horizon cw<br><img width="250" alt="RollHorizonCorrection" src="https://github.com/user-attachments/assets/ffdf9d76-81e0-46c9-9063-8ff449ff938a" /> |
 | Corrected image<br>(schematic) | north at center<br>horizon level<br><img width="250" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> | north at center<br>horizon level<br><img width="250" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> |
-| Corrected image<br>(vimage viewer) | <img width="250" alt="R0017286_view" src="https://github.com/user-attachments/assets/e017cb19-b85c-4095-a9f3-3c7ba2adf74e" />
- |  |
+| Corrected image<br>(vimage viewer) | | <img width="250" alt="R0017286_view" src="https://github.com/user-attachments/assets/e017cb19-b85c-4095-a9f3-3c7ba2adf74e" />
+ |
 
-<img width="719" height="470" alt="R0017286_view" src="https://github.com/user-attachments/assets/e017cb19-b85c-4095-a9f3-3c7ba2adf74e" />
