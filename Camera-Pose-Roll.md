@@ -33,6 +33,6 @@ The GPano angle metadata are created by the camera itself. This line of cameras 
 | Camera<br>My Ricoh Theta S | lens points north<br>camera level<br><img width="250" alt="IMG_1482_cropped" src="https://github.com/user-attachments/assets/1e58f548-c8a8-4c67-9aa7-c2ad1fb5d79d" /> | right side dipped down<br><img width="250" alt="IMG_1484_cropped2" src="https://github.com/user-attachments/assets/dafa550c-0fe4-44b8-820a-373b606b03d5" /> |
 | Uncorrected image<br>(schematic) | north at center<br>horizon level<br><img width="250" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> | horizon rotated ccw<br><img width="250" alt="RollHorizon" src="https://github.com/user-attachments/assets/b255eee9-923c-4595-bc50-8aa683329c24" /> |
 | Uncorrected image<br>(cropped) |  |  |
-| GPano:PoseRollDegrees<br>(from the camera itself) |  |  |
+| GPano:PoseRollDegrees<br>(from the camera itself) | -0.7 degrees | +10.1 degrees |
 | Viewer correction | none | rotate horizon cw<br><img width="250" alt="RollHorizonCorrection" src="https://github.com/user-attachments/assets/ffdf9d76-81e0-46c9-9063-8ff449ff938a" /> |
 | Corrected image<br>(schematic) | north at center<br>horizon level<br><img width="250" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> | north at center<br>horizon level<br><img width="250" alt="oriented_image" src="https://github.com/user-attachments/assets/47e592d0-9ad0-45db-a234-c1b55c2a6eaf"/> |
