@@ -57,3 +57,4 @@ I loaded the same +10.1 degree PoseRollDegrees image from the table above in sev
 | [Panoee](https://panoee.live/) | <img width="250" alt="image" src="https://github.com/user-attachments/assets/c5043ae2-81ff-47eb-8b30-3be7bbbcb027" /> | FAIL<br>(metadata ignored) |
 | [Panoraven](https://panoraven.com/en/share-360-photo) | <img width="250" alt="panoraven" src="https://github.com/user-attachments/assets/2911a935-bde0-4101-90e2-3c3a30364341" /> | FAIL<br>(metadata ignored) |
 | [SimplePanoramaViewer](https://apps.microsoft.com/detail/9ppd1bz9pkbj?hl=en-US&gl=US) | <img width="250" alt="SimplePanoramaViewer" src="https://github.com/user-attachments/assets/ba82a1ad-4dae-420e-bb6d-d67e6ed66e97" /> | FAIL<br>(metadata ignored) |
+| [PhotosphereViewer](https://photo-sphere-viewer.js.org/playground.html) | <img width="250" alt="photo-sphere-viewer" src="https://github.com/user-attachments/assets/6f506433-e00a-4b59-b3a5-a7e878871c4d" /> | FAIL<br>(wrong sign) |
