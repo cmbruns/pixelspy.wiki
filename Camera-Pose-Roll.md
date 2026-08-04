@@ -46,15 +46,15 @@ I loaded the same +10.1 degree PoseRollDegrees image from the table above in sev
 
 | Viewer | Result | Verdict |
 | ------ | ------ | ------- |
+| [360PanoMeta](https://tools.rodrigopolo.com/360PanoMeta/) | <img width="250" alt="360PanoMeta_new" src="https://github.com/user-attachments/assets/7b8d1b62-8da2-4aa1-8514-e81dc528239e" /> | PASS<br>~~FAIL~~ |
 | [360PhotoCam](https://360photocam.com/online-viewer/) | <img width="250" alt="360PhotoCam" src="https://github.com/user-attachments/assets/ec7027bd-0e6b-435e-93a7-1b1ec0a69c61" />| PASS |
 | [PanoramaGenerator](https://panoramagenerator.com/360-panorama-viewer) | <img width="250" alt="PanoramaGenerator" src="https://github.com/user-attachments/assets/13608c31-492b-4f7d-835a-2c65e3d89e18" /> | PASS |
+| [PhotosphereViewer](https://photo-sphere-viewer.js.org/playground.html) | <img width="250" alt="photo-sphere-viewer_new" src="https://github.com/user-attachments/assets/3d887732-82dd-4b13-8a35-a1fb70d3fad8" /> | PASS<br>~~FAIL~~ |
 | [renderstuff](https://renderstuff.com/tools/360-panorama-web-viewer/) | <img width="250" alt="renderstuff" src="https://github.com/user-attachments/assets/e516bd8f-5ef5-4330-82ea-e64f5b8a4490" /> | PASS |
 | [vimage](https://github.com/cmbruns/vimage) | <img width="250" alt="R0017286_view" src="https://github.com/user-attachments/assets/e017cb19-b85c-4095-a9f3-3c7ba2adf74e" />| PASS |
-| [360PanoMeta](https://tools.rodrigopolo.com/360PanoMeta/) | <img width="250" alt="360PanoMeta" src="https://github.com/user-attachments/assets/83058ebb-77fd-4cac-8139-29399e17251b" /> | FAIL<br>(wrong sign) |
 | [FSPViewer](https://www.fsoft.it/FSPViewer/download/) | <img width="250" alt="fspviewer" src="https://github.com/user-attachments/assets/b58a2b0d-64d1-43fb-af12-3667d0c5eaec" /> | FAIL<br>(metadata ignored) |
 | [Html360](https://progamergov.github.io/html-360-viewer/) | <img width="250" alt="Html360" src="https://github.com/user-attachments/assets/84979e37-faa8-420d-a165-13e4b29d17ea" /> | FAIL<br>(metadata ignored) |
 | [Pannelum](https://pannellum.org/documentation/overview/tutorial/) | <img width="250" alt="pannelum" src="https://github.com/user-attachments/assets/a1574c08-2c1b-47d9-ad08-2551ce9ab3d9" /> | FAIL<br>(metadata ignored) |
 | [Panoee](https://panoee.live/) | <img width="250" alt="image" src="https://github.com/user-attachments/assets/c5043ae2-81ff-47eb-8b30-3be7bbbcb027" /> | FAIL<br>(metadata ignored) |
 | [Panoraven](https://panoraven.com/en/share-360-photo) | <img width="250" alt="panoraven" src="https://github.com/user-attachments/assets/2911a935-bde0-4101-90e2-3c3a30364341" /> | FAIL<br>(metadata ignored) |
 | [SimplePanoramaViewer](https://apps.microsoft.com/detail/9ppd1bz9pkbj?hl=en-US&gl=US) | <img width="250" alt="SimplePanoramaViewer" src="https://github.com/user-attachments/assets/ba82a1ad-4dae-420e-bb6d-d67e6ed66e97" /> | FAIL<br>(metadata ignored) |
-| [PhotosphereViewer](https://photo-sphere-viewer.js.org/playground.html) | <img width="250" alt="photo-sphere-viewer" src="https://github.com/user-attachments/assets/6f506433-e00a-4b59-b3a5-a7e878871c4d" /> | FAIL<br>(wrong sign) |
