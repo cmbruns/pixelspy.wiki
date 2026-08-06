@@ -1,5 +1,5 @@
  - [ ] Run tests
- - [ ] Set version number in CMakeLists.txt
+ - [ ] Set version number in vmg/version.py
  - [ ] Configure and Generate in CMake
  - [ ] Build the "PACKAGE" rule
  - [ ] Uninstall previous version
