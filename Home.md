@@ -1,1 +1,1 @@
-Welcome to the vimage wiki!
+Welcome to the PixelSpy wiki!
